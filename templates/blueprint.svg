@@ -1,0 +1,12 @@
+<svg class="blueprint" viewBox="0 0 440 302" role="img" aria-label="{{ t('AgendaFácil: interface React, API Spring Boot e banco PostgreSQL.','AgendaFácil: React interface, Spring Boot API and PostgreSQL database.') }}">
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#395054" stroke-width=".65"/></pattern><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#69d8bd"/></pattern></defs>
+<rect width="440" height="302" fill="#111c20"/><rect width="440" height="302" fill="url(#grid)"/>
+<g stroke="#48635f" fill="none" stroke-dasharray="3 5"><path d="M52 115v108m115-160v110m113-58v108m-113-55v110"/><path d="m28 226 139 66 142-66-142-66z"/></g>
+{% for y,col,edge,side,detail in [(203,'#203638','#588983','#193031','db'),(143,'#285148','#77bdaa','#1b3e39','api'),(83,'#a9ebcc','#d2ffe3','#598e79','ui')] %}
+<g transform="translate(166 {{ y }})"><path d="m-108 26 108 49 109-49v9l-109 51-108-50z" fill="{{ side }}" stroke="{{ edge }}"/>
+<g transform="matrix(.91 .416 -.91 .416 0 -24)" stroke="{{ edge }}" fill="{{ col }}"><rect x="0" y="0" width="119" height="119" rx="4"/>
+{% if detail=='ui' %}<g stroke="#3f715d" fill="none" stroke-width="2"><rect x="13" y="15" width="94" height="87" rx="3"/><path d="M13 31h94m-74 0v71"/><rect x="41" y="42" width="23" height="21" rx="2" fill="#7bb99a"/><rect x="72" y="42" width="24" height="21" rx="2"/><path d="M41 74h50M41 83h34M20 22h3m5 0h3"/></g>
+{% elif detail=='api' %}<rect x="8" y="8" width="103" height="103" rx="3" fill="url(#dots)"/><g stroke="#93d8bd" fill="none"><rect x="34" y="34" width="52" height="52" rx="4"/><path d="M44 34V17m13 17V12m13 22V19M34 49H14m20 13H9m25 12H18m68-30h19M86 58h23M86 73h14"/></g>
+{% else %}<g fill="none" stroke="#639990"><rect x="13" y="13" width="93" height="93" rx="3"/><path d="M25 35h68M25 47h68M25 59h68M25 71h68M25 83h68"/></g>{% endif %}</g></g>{% endfor %}
+<g font-family="monospace" font-size="12" fill="#c2d6cf"><path d="M254 100h38l14-14h11m-63 73h38l14-14h11m-63 72h38l14-14h11" fill="none" stroke="#81a69e"/><text x="320" y="89">React</text><text x="320" y="148">Spring Boot</text><text x="320" y="206">PostgreSQL</text></g>
+<g fill="none" stroke="#7caca0"><path d="M12 22V12h10m396 0h10v10M12 280v10h10m396 0h10v-10"/></g></svg>

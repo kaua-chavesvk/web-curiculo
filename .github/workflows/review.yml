@@ -1,0 +1,32 @@
+name: Verificar portfólio
+on:
+  push:
+    branches-ignore: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: python -m pip install -r requirements.txt
+      - run: npm ci
+      - run: npm audit --audit-level=high
+      - run: python scripts/activity.py
+      - run: python scripts/build.py
+      - run: npm run lint
+      - run: npx playwright-core install --with-deps chromium
+      - run: npm test
+      - run: python scripts/stage.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .reports/site

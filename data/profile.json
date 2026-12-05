@@ -1,0 +1,41 @@
+{
+  "name": "Kauã Chaves",
+  "owner": "kaua-chavesvk",
+  "site": "https://kaua-chavesvk.github.io/web-curiculo/",
+  "email": "kauasilva2426@gmail.com",
+  "whatsapp": "https://wa.me/5585991254205",
+  "phone": "(85) 99125-4205",
+  "instagram": "https://instagram.com/kaua.chavex",
+  "linkedin": null,
+  "location": {
+    "pt": "Fortaleza, Ceará, Brasil",
+    "en": "Fortaleza, Ceará, Brazil"
+  },
+  "title": {
+    "pt": "Desenvolvedor de Software Full-Stack | Engenharia de Software | Java e TypeScript",
+    "en": "Full-Stack Software Developer | Software Engineering | Java and TypeScript"
+  },
+  "summary": {
+    "pt": "Estudante de Análise e Desenvolvimento de Sistemas e estagiário de TI. Desenvolvo aplicações full-stack com Java e TypeScript, da interface às regras que protegem os dados.",
+    "en": "Systems Analysis and Development student and IT intern. I build full-stack applications with Java and TypeScript, from the interface to the rules that protect the data."
+  },
+  "objective": {
+    "pt": "Atuar em engenharia de software, desenvolvimento full-stack ou back-end, ou análise de tecnologia em nível júnior. Tenho interesse em sistemas financeiros e aplicações de inteligência artificial.",
+    "en": "Junior roles in software engineering, full-stack or back-end development, and technology analysis. I’m interested in financial systems and AI applications."
+  },
+  "role": {
+    "pt": "Estagiário de Tecnologia da Informação",
+    "en": "Information Technology Intern"
+  },
+  "employer": null,
+  "start": null,
+  "duties": [],
+  "outcomes": [],
+  "degree": {
+    "pt": "Análise e Desenvolvimento de Sistemas",
+    "en": "Systems Analysis and Development"
+  },
+  "school": "Centro Universitário Fametro — Unifametro",
+  "certifications": [],
+  "spokenLanguages": []
+}

@@ -1,35 +1,66 @@
-# Currículo web — Kauã Chaves
+# Kauã Chaves · Currículo e portfólio
 
-Currículo e portfólio pessoal, com formação, tecnologias, contato e projetos públicos do GitHub.
+Portfólio bilíngue de um estagiário de TI e estudante de Análise e Desenvolvimento de Sistemas em Fortaleza. A página apresenta experiência profissional, formação, competências com evidências e três estudos de caso de projetos pessoais.
 
-**Site:** https://kaua-chavesvk.github.io/web-curiculo/
+[Endereço de produção do currículo](https://kaua-chavesvk.github.io/web-curiculo/) · [Auditoria dos projetos](docs/auditoria.md) · [Matriz de evidências](docs/evidencias.md) · [Validação local](docs/validacao.md)
 
-## Projetos apresentados
+![Página inicial em português, em uma janela de desktop](docs/desktop.webp)
 
-- [Trilha](https://trilha-processo-seletivo.vercel.app/) — acompanhamento de candidaturas com Java, Spring Boot, React, TypeScript e PostgreSQL. [Código](https://github.com/kaua-chavesvk/processo-seletivo).
-- [EquipeDesk](https://miakaelsondesk.vercel.app/) — gestão de chamados com Next.js, React, TypeScript e Supabase. [Código](https://github.com/kaua-chavesvk/equipedesk).
-- [TicketNow](https://kaua-chavesvk.github.io/ticketnow-portifolio/) — projeto de ingressos com HTML, CSS, JavaScript e API Ticketmaster. [Código](https://github.com/kaua-chavesvk/ticketnow-portifolio).
-- [Currículo web](https://kaua-chavesvk.github.io/web-curiculo/) — este site.
+[Captura em tela de celular](docs/mobile.webp)
 
-## Desenvolvimento
+## Arquitetura
 
-Site estático, sem dependências de instalação ou compilação. Abra `index.html` no navegador ou use um servidor local, por exemplo `python -m http.server 8080`.
+HTML estático em português e inglês. Python e Jinja renderizam páginas completas durante o build. ReportLab usa os mesmos dados para gerar os dois currículos A4. JavaScript no navegador cuida do tema e do filtro de competências. A navegação, os estudos de caso, a matriz completa e o download funcionam com JavaScript desativado.
 
-- `index.html`: conteúdo e metadados de compartilhamento.
-- `styles.css`: visual, responsividade e impressão em A4.
-- `script.js`: botão que abre a impressão para salvar em PDF e ano do rodapé.
-- `assets/`: retrato original do currículo e favicon.
+Os links internos são relativos. As páginas de casos têm arquivos HTML próprios. As URLs canônicas, o sitemap e os metadados sociais usam o caminho de publicação `/web-curiculo/`. O servidor de produção só precisa servir arquivos.
 
-O conteúdo, a navegação e os contatos funcionam sem JavaScript. O botão de PDF depende do recurso de impressão do navegador; escolha **Salvar como PDF** na janela aberta. Os links dos repositórios e contatos aparecem também na impressão.
+| Caminho | Conteúdo |
+|---|---|
+| `data/profile.json` | Identidade, contatos, formação, experiência e campos opcionais |
+| `data/projects.json` | Fichas bilíngues, estudos de caso e arquivos-fonte identificados por commit |
+| `data/activity.json` | Retrato dos repositórios públicos selecionados, obtido pela API do GitHub |
+| `templates/`, `data/icons.json` | Componentes Jinja, textos de interface e diagramas SVG |
+| `scripts/` | Geração de HTML, sitemap, PDFs, atividade e pacote de publicação |
+| `assets/` | Superfícies gráficas, capturas reais, retrato e PDFs |
+| `casos/`, `en/`, `index.html`, `evidencias.html` | Saídas estáticas versionadas |
+| `tests/`, `.github/workflows/` | Verificações no navegador e preparação do artefato Pages |
 
-## Atualização do conteúdo
+## Abrir e executar
 
-Edite o HTML ao adicionar projetos ou alterar formação e contatos. A lista de projetos é atualizada manualmente a partir dos repositórios públicos. O semestre foi omitido porque o perfil e o currículo anteriores divergiam. As tecnologias são apresentadas sem porcentagens de domínio.
+Para visualizar a versão versionada, execute no diretório do projeto e abra o endereço local. O comando também funciona na pasta extraída do pacote do site.
 
-A publicação usa o GitHub Pages da branch `main`, na raiz do repositório. Ao enviar alterações para essa branch, acompanhe a publicação em Actions.
+```sh
+python -m http.server 8000 --bind 127.0.0.1
+```
 
-## Autor
+A página inicial fica em [localhost:8000](http://localhost:8000/). Para conferir o prefixo original, inicie o servidor no diretório pai e abra `/web-curiculo/`.
 
-Kauã da Silva Aragão Chaves · Fortaleza, CE
+## Editar e reconstruir
 
-[E-mail](mailto:kauasilva2426@gmail.com) · [GitHub](https://github.com/kaua-chavesvk)
+Use Python 3.13 ou 3.14 e Node.js 24 para as ferramentas de desenvolvimento.
+
+```sh
+python -m venv .venv
+# PowerShell: .\.venv\Scripts\Activate.ps1
+# Bash: source .venv/bin/activate
+python -m pip install -r requirements.txt
+python scripts/build.py
+npm ci
+npx playwright-core install chromium
+npm run lint
+npm test
+```
+
+Para testar com um Chrome já instalado, defina `CHROME_PATH` com o caminho do executável. Alterações nos JSONs e templates devem ser acompanhadas pelos arquivos estáticos e PDFs regenerados.
+
+**Dados a completar pelo titular.** Em `profile.json`, preencha `employer`, `start`, `duties` e `outcomes` apenas com fatos confirmados sobre o estágio. As duas listas recebem objetos com as chaves `pt` e `en`. O build omite campos vazios. O endereço de LinkedIn depende de confirmação. Certificações e níveis de idiomas permanecem sem registros. Python está em estudo conforme o currículo anterior.
+
+**Atualizar atividade.** Execute `python scripts/activity.py` antes do build para atualizar o retrato dos repositórios públicos selecionados. A consulta é feita no ambiente de build. Em caso de erro ou resposta incompleta, o script preserva o retrato anterior. Visitantes recebem HTML pronto.
+
+**Atualizar evidências.** Cada funcionalidade aponta para um caminho e um SHA. Ao revisar um projeto, confira a implementação naquela revisão, revise os textos nos dois idiomas e regenere o site. A documentação de autoria do Trilha identifica onde houve auxílio do Codex.
+
+## Imagens e publicação
+
+As capturas de projetos vêm de `agendafacil/docs/agenda.png`, `processo-seletivo/docs/funil.png` e `equipedesk/artifacts/workspace-kanban-dark-desktop.png`. Exibem ambientes de demonstração e foram convertidas em WebP. O avatar vem do retrato já público no currículo.
+
+A CI valida dependências, renderiza o site, testa e prepara um artefato para GitHub Pages. Para preparar o mesmo diretório localmente, execute `python scripts/stage.py`; o resultado fica em `.reports/site/`. O workflow tem permissão de leitura do conteúdo e não contém etapa de deploy. A incorporação na branch de produção e a publicação dependem da autorização do titular.

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="{{ 'pt-BR' if lang=='pt' else 'en' }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title><meta name="description" content="{{ description }}">
+<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#101517">
+<link rel="canonical" href="{{ canonical }}"><link rel="alternate" hreflang="pt-BR" href="{{ pt_url }}"><link rel="alternate" hreflang="en" href="{{ en_url }}">
+<meta property="og:type" content="{{ 'article' if case else 'website' }}"><meta property="og:title" content="{{ title }}"><meta property="og:description" content="{{ description }}"><meta property="og:url" content="{{ canonical }}"><meta property="og:image" content="{{ profile.site }}assets/{{ case.photo if case else 'social.jpg' }}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{{ title }}"><meta name="twitter:description" content="{{ description }}"><meta name="twitter:image" content="{{ profile.site }}assets/{{ case.photo if case else 'social.jpg' }}">
+<link rel="icon" href="{{ root }}assets/favicon.svg"><link rel="stylesheet" href="{{ root }}styles.css">
+<script src="{{ root }}script.js" defer></script><script type="application/ld+json">{{ schema|tojson }}</script>
+</head><body>
+<a class="skip" href="#main">{{ t('Pular para o conteúdo','Skip to content') }}</a>
+<header><div class="wrap bar"><a class="brand" href="{{ home }}#inicio"><img src="{{ root }}assets/favicon.svg" width="34" height="34" alt=""><b>Kauã Chaves</b></a>
+<nav aria-label="{{ t('Principal','Main') }}"><a href="{{ home }}#projetos">{{ t('Projetos','Projects') }}</a><a href="{{ home }}#perfil">{{ t('Perfil','Profile') }}</a><a href="{{ home }}#competencias">{{ t('Competências','Skills') }}</a><a href="{{ home }}#contato">{{ t('Contato','Contact') }}</a></nav>
+<div class="controls"><a class="lang" href="{{ alternate }}" hreflang="{{ 'en' if lang=='pt' else 'pt-BR' }}" aria-label="{{ t('EN · Read in English','PT · Ler em português') }}">{{ t('EN','PT') }}</a><button type="button" class="theme" hidden aria-label="{{ t('Tema claro','Light theme') }}" aria-pressed="false">{{ icon('sun') }}</button></div></div></header>
+<main id="main" class="wrap">{% block content %}{% endblock %}</main>
+<footer><div class="wrap bar"><b>Kauã Chaves</b><span>Fortaleza · Brasil</span><a href="#main">{{ t('Voltar ao início','Back to top') }} ↑</a></div></footer></body></html>

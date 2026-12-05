@@ -1,346 +1,54 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Kauã Chaves — Currículo e projetos</title>
-    <meta
-      name="description"
-      content="Kauã da Silva Aragão Chaves, estudante de ADS na Unifametro, em Fortaleza. Conheça meus projetos Trilha, EquipeDesk e TicketNow."
-    />
-    <meta name="theme-color" content="#002FA7" />
-    <meta property="og:title" content="Kauã Chaves — Currículo e projetos" />
-    <meta
-      property="og:description"
-      content="Desenvolvedor em formação. Projetos, tecnologias e contato para oportunidades em TI."
-    />
-    <meta property="og:type" content="profile" />
-    <meta
-      property="og:url"
-      content="https://kaua-chavesvk.github.io/web-curiculo/"
-    />
-    <meta
-      property="og:image"
-      content="https://kaua-chavesvk.github.io/web-curiculo/assets/kaua.jpg"
-    />
-    <link
-      rel="canonical"
-      href="https://kaua-chavesvk.github.io/web-curiculo/"
-    />
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="styles.css?v=projeto-trilha" />
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-    <div class="page">
-      <header class="topbar">
-        <a class="wordmark" href="#inicio">Kauã Chaves<span>.</span></a>
-        <nav aria-label="Navegação principal">
-          <a href="#projetos">Projetos</a><a href="#sobre">Sobre</a
-          ><a href="#contato">Contato</a>
-        </nav>
-      </header>
-      <main id="conteudo">
-        <section class="hero" id="inicio" aria-labelledby="titulo">
-          <div>
-            <p class="eyebrow">Fortaleza, CE — Brasil</p>
-            <h1 id="titulo">Kauã Chaves</h1>
-            <p class="hero-role">Desenvolvedor em formação</p>
-            <p class="intro">
-              Estudante de Análise e Desenvolvimento de Sistemas na Unifametro.
-              Aprendo construindo projetos para a web, da interface ao banco de
-              dados.
-            </p>
-            <div class="actions">
-              <a class="button primary" href="#projetos"
-                >Conheça meus projetos</a
-              ><button
-                class="button secondary"
-                id="print-resume"
-                type="button"
-                hidden
-              >
-                Salvar currículo em PDF
-              </button>
-            </div>
-            <p class="availability">Buscando oportunidade de estágio em TI</p>
-          </div>
-          <figure class="portrait">
-            <img
-              src="assets/kaua.jpg"
-              alt="Retrato de Kauã Chaves"
-              width="720"
-              height="1600"
-              fetchpriority="high"
-            />
-            <figcaption>
-              Kauã da Silva Aragão Chaves<span>ADS · Unifametro</span>
-            </figcaption>
-          </figure>
-        </section>
-        <section
-          class="projects"
-          id="projetos"
-          aria-labelledby="projetos-titulo"
-        >
-          <div class="section-heading">
-            <h2 id="projetos-titulo">Projetos</h2>
-            <a
-              class="text-link"
-              href="https://github.com/kaua-chavesvk"
-              target="_blank"
-              rel="noopener noreferrer"
-              >Ver meu GitHub</a
-            >
-          </div>
-          <article class="project featured" id="trilha" aria-labelledby="trilha-titulo">
-            <div class="project-body">
-              <p class="project-category">Recrutamento e seleção</p>
-              <h3 id="trilha-titulo">Trilha</h3>
-              <p>
-                O recrutador move a candidatura de triagem para entrevista e o
-                candidato acompanha a decisão no próprio histórico. A API grava
-                a mudança de etapa e a orientação ao candidato na mesma transação
-                no PostgreSQL.
-              </p>
-              <ul class="tags" aria-label="Tecnologias do Trilha">
-                <li>Java 21</li>
-                <li>Spring Boot</li>
-                <li>React</li>
-                <li>TypeScript</li>
-                <li>PostgreSQL</li>
-              </ul>
-            </div>
-            <div class="project-actions">
-              <a
-                class="text-link"
-                href="https://trilha-processo-seletivo.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Experimentar a demonstração do Trilha sem cadastro"
-                >Experimentar demo</a
-              >
-              <a
-                class="text-link"
-                href="https://github.com/kaua-chavesvk/processo-seletivo"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver código do Trilha no GitHub"
-                >Ver código</a
-              >
-            </div>
-            <figure class="project-preview">
-              <img
-                src="assets/trilha.png"
-                alt="Quadro do Trilha com candidaturas distribuídas por etapa da seleção"
-                width="1440"
-                height="960"
-                decoding="async"
-              />
-              <figcaption>Funil de seleção na visão do recrutador</figcaption>
-            </figure>
-          </article>
-          <article class="project featured">
-            <div class="project-body">
-              <p class="project-category">Atendimento interno</p>
-              <h3>EquipeDesk</h3>
-              <p>
-                Aplicação de gestão de chamados com espaços por empresa, equipe
-                e acompanhamento do atendimento. Interface em português e
-                inglês, autenticação e persistência com Supabase.
-              </p>
-              <ul class="tags" aria-label="Tecnologias do EquipeDesk">
-                <li>Next.js</li>
-                <li>React</li>
-                <li>TypeScript</li>
-                <li>Tailwind CSS</li>
-                <li>Supabase</li>
-                <li>PostgreSQL</li>
-              </ul>
-            </div>
-            <div class="project-actions">
-              <a
-                class="button primary"
-                href="https://miakaelsondesk.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Acessar o site do EquipeDesk"
-                >Acessar site</a
-              ><a
-                class="text-link"
-                href="https://github.com/kaua-chavesvk/equipedesk"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver código do EquipeDesk no GitHub"
-                >Ver código</a
-              >
-            </div>
-            <figure class="project-preview">
-              <img
-                src="assets/equipedesk.png"
-                alt="Painel do EquipeDesk com indicadores e lista de chamados recentes"
-                width="1440"
-                height="1919"
-                decoding="async"
-              />
-              <figcaption>Painel de demonstração do EquipeDesk</figcaption>
-            </figure>
-          </article>
-          <article class="project">
-            <div class="project-body">
-              <p class="project-category">Eventos e ingressos</p>
-              <h3>TicketNow</h3>
-              <p>
-                Projeto de plataforma de ingressos desenvolvido com HTML, CSS e
-                JavaScript, com integração à API Ticketmaster para explorar
-                eventos.
-              </p>
-              <ul class="tags" aria-label="Tecnologias do TicketNow">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>API Ticketmaster</li>
-              </ul>
-            </div>
-            <div class="project-actions">
-              <a
-                class="button secondary"
-                href="https://kaua-chavesvk.github.io/ticketnow-portifolio/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Acessar o site do TicketNow"
-                >Acessar site</a
-              ><a
-                class="text-link"
-                href="https://github.com/kaua-chavesvk/ticketnow-portifolio"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver código do TicketNow no GitHub"
-                >Ver código</a
-              >
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-body">
-              <p class="project-category">Apresentação profissional</p>
-              <h3>Currículo web</h3>
-              <p>
-                Meu espaço para apresentar a formação, as tecnologias que estudo
-                e os projetos publicados. Site responsivo com navegação
-                acessível e versão para impressão.
-              </p>
-              <ul class="tags" aria-label="Tecnologias do currículo web">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>GitHub Pages</li>
-              </ul>
-            </div>
-            <div class="project-actions">
-              <a
-                class="text-link"
-                href="https://github.com/kaua-chavesvk/web-curiculo"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Ver código do currículo web no GitHub"
-                >Ver código</a
-              >
-            </div>
-          </article>
-        </section>
-        <section
-          class="section-split"
-          id="sobre"
-          aria-labelledby="sobre-titulo"
-        >
-          <div>
-            <h2 id="sobre-titulo">Sobre mim</h2>
-          </div>
-          <div class="about-content">
-            <p>
-              Sou Kauã da Silva Aragão Chaves, de Fortaleza. Estudo Análise e
-              Desenvolvimento de Sistemas na Unifametro e tenho interesse em
-              desenvolvimento web e de software.
-            </p>
-            <p>
-              Meus projetos reúnem interfaces com HTML, CSS e JavaScript e uma
-              aplicação com React, Next.js, TypeScript e Supabase. No Trilha, uso
-              Java e Spring Boot para integrar a interface ao PostgreSQL. Também
-              estudo Python.
-            </p>
-            <p>
-              Busco meu primeiro estágio em TI para aplicar esses conhecimentos,
-              aprender com uma equipe e participar de projetos reais.
-            </p>
-            <div class="education">
-              <p class="eyebrow">Formação acadêmica</p>
-              <h3>Análise e Desenvolvimento de Sistemas</h3>
-              <p>Centro Universitário Fametro — Unifametro</p>
-              <p>Graduação em andamento · Fortaleza, CE</p>
-            </div>
-          </div>
-        </section>
-        <section class="section-split" aria-labelledby="skills-titulo">
-          <div>
-            <h2 id="skills-titulo">Tecnologias</h2>
-          </div>
-          <div class="skill-groups">
-            <div>
-              <h3>Interfaces web</h3>
-              <p>
-                HTML · CSS · JavaScript · TypeScript · React · Next.js ·
-                Tailwind CSS
-              </p>
-            </div>
-            <div>
-              <h3>Dados e ferramentas</h3>
-              <p>Supabase · PostgreSQL · Git · GitHub · GitHub Pages</p>
-            </div>
-            <div>
-              <h3>Também em estudo</h3>
-              <p>Java · Python</p>
-            </div>
-          </div>
-        </section>
-        <section
-          class="contact section-split"
-          id="contato"
-          aria-labelledby="contato-titulo"
-        >
-          <div>
-            <h2 id="contato-titulo">Vamos conversar?</h2>
-            <p>
-              Para oportunidades de estágio e conversas sobre desenvolvimento.
-            </p>
-          </div>
-          <div class="contact-links">
-            <a href="mailto:kauasilva2426@gmail.com"
-              ><span>E-mail</span><strong>kauasilva2426@gmail.com</strong></a
-            ><a
-              href="https://wa.me/5585991254205"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><span>WhatsApp</span><strong>(85) 99125-4205</strong></a
-            ><a
-              href="https://github.com/kaua-chavesvk"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><span>GitHub</span><strong>@kaua-chavesvk</strong></a
-            ><a
-              href="https://instagram.com/kaua.chavex"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><span>Instagram</span><strong>@kaua.chavex</strong></a
-            >
-          </div>
-        </section>
-      </main>
-      <footer>
-        <p>Kauã da Silva Aragão Chaves</p>
-        <a href="#inicio">Voltar ao início</a>
-        <p>Fortaleza, CE · <span id="year">2026</span></p>
-      </footer>
-    </div>
-  </body>
-</html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kauã Chaves | Desenvolvedor Full-Stack e Engenharia de Software</title><meta name="description" content="Estudante de Análise e Desenvolvimento de Sistemas e estagiário de TI. Desenvolvo aplicações full-stack com Java e TypeScript, da interface às regras que protegem os dados.">
+<meta name="color-scheme" content="dark light"><meta name="theme-color" content="#101517">
+<link rel="canonical" href="https://kaua-chavesvk.github.io/web-curiculo/"><link rel="alternate" hreflang="pt-BR" href="https://kaua-chavesvk.github.io/web-curiculo/"><link rel="alternate" hreflang="en" href="https://kaua-chavesvk.github.io/web-curiculo/en/">
+<meta property="og:type" content="website"><meta property="og:title" content="Kauã Chaves | Desenvolvedor Full-Stack e Engenharia de Software"><meta property="og:description" content="Estudante de Análise e Desenvolvimento de Sistemas e estagiário de TI. Desenvolvo aplicações full-stack com Java e TypeScript, da interface às regras que protegem os dados."><meta property="og:url" content="https://kaua-chavesvk.github.io/web-curiculo/"><meta property="og:image" content="https://kaua-chavesvk.github.io/web-curiculo/assets/social.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Kauã Chaves | Desenvolvedor Full-Stack e Engenharia de Software"><meta name="twitter:description" content="Estudante de Análise e Desenvolvimento de Sistemas e estagiário de TI. Desenvolvo aplicações full-stack com Java e TypeScript, da interface às regras que protegem os dados."><meta name="twitter:image" content="https://kaua-chavesvk.github.io/web-curiculo/assets/social.jpg">
+<link rel="icon" href="assets/favicon.svg"><link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "address": {"@type": "PostalAddress", "addressCountry": "BR", "addressLocality": "Fortaleza", "addressRegion": "CE"}, "jobTitle": "Estagi\u00e1rio de Tecnologia da Informa\u00e7\u00e3o", "name": "Kau\u00e3 Chaves", "sameAs": ["https://github.com/kaua-chavesvk", "https://instagram.com/kaua.chavex"], "url": "https://kaua-chavesvk.github.io/web-curiculo/"}</script>
+</head><body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+<header><div class="wrap bar"><a class="brand" href="#inicio"><img src="assets/favicon.svg" width="34" height="34" alt=""><b>Kauã Chaves</b></a>
+<nav aria-label="Principal"><a href="#projetos">Projetos</a><a href="#perfil">Perfil</a><a href="#competencias">Competências</a><a href="#contato">Contato</a></nav>
+<div class="controls"><a class="lang" href="en/index.html" hreflang="en" aria-label="EN · Read in English">EN</a><button type="button" class="theme" hidden aria-label="Tema claro" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button></div></div></header>
+<main id="main" class="wrap"><section class="hero" id="inicio"><div class="intro" id="conteudo"><div class="availability"><i></i>Aberto a oportunidades</div>
+<h1 id="titulo">Kauã <em>Chaves</em></h1>
+<p class="profession">Desenvolvedor de Software Full-Stack<span>Engenharia de Software · Java e TypeScript</span></p>
+<p class="lede">Estudante de Análise e Desenvolvimento de Sistemas e estagiário de TI. Desenvolvo aplicações full-stack com Java e TypeScript, da interface às regras que protegem os dados.</p>
+<div class="actions"><a class="button primary" href="#projetos">Explorar projetos <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="button" href="assets/kaua-chaves.pdf" download><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg> Baixar currículo</a></div>
+<div class="byline"><img src="assets/kaua.webp" width="34" height="34" alt="Kauã Chaves"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0z"/><circle cx="12" cy="10" r="2"/></svg> Fortaleza, Ceará, Brasil</span><a href="https://github.com/kaua-chavesvk"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21v-3c-4 1-4-2-6-3m14 6v-4c0-1-1-2-1-2 4-.4 6-2.4 6-6 0-1.5-.5-3-1.5-4 .2-.8.2-2.2-.4-3-1.8 0-3 1-4 1.7a12 12 0 0 0-7 0C7 3 6 2 4 2c-.5 1-.6 2.4-.3 3.2C2.6 6.3 2 7.6 2 9c0 3.8 2 5.6 6.2 6-.8.8-1 1.8-1 2.7"/></svg> GitHub ↗</a></div></div>
+<figure class="system"><figcaption><span class="mini"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-5 9 5-9 5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg> ARQUITETURA</span><span>AgendaFácil</span></figcaption>
+<svg class="blueprint" viewBox="0 0 440 302" role="img" aria-label="AgendaFácil: interface React, API Spring Boot e banco PostgreSQL.">
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#395054" stroke-width=".65"/></pattern><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".7" fill="#69d8bd"/></pattern></defs>
+<rect width="440" height="302" fill="#111c20"/><rect width="440" height="302" fill="url(#grid)"/>
+<g stroke="#48635f" fill="none" stroke-dasharray="3 5"><path d="M52 115v108m115-160v110m113-58v108m-113-55v110"/><path d="m28 226 139 66 142-66-142-66z"/></g>
+<g transform="translate(166 203)"><path d="m-108 26 108 49 109-49v9l-109 51-108-50z" fill="#193031" stroke="#588983"/>
+<g transform="matrix(.91 .416 -.91 .416 0 -24)" stroke="#588983" fill="#203638"><rect x="0" y="0" width="119" height="119" rx="4"/>
+<g fill="none" stroke="#639990"><rect x="13" y="13" width="93" height="93" rx="3"/><path d="M25 35h68M25 47h68M25 59h68M25 71h68M25 83h68"/></g></g></g><g transform="translate(166 143)"><path d="m-108 26 108 49 109-49v9l-109 51-108-50z" fill="#1b3e39" stroke="#77bdaa"/>
+<g transform="matrix(.91 .416 -.91 .416 0 -24)" stroke="#77bdaa" fill="#285148"><rect x="0" y="0" width="119" height="119" rx="4"/>
+<rect x="8" y="8" width="103" height="103" rx="3" fill="url(#dots)"/><g stroke="#93d8bd" fill="none"><rect x="34" y="34" width="52" height="52" rx="4"/><path d="M44 34V17m13 17V12m13 22V19M34 49H14m20 13H9m25 12H18m68-30h19M86 58h23M86 73h14"/></g>
+</g></g><g transform="translate(166 83)"><path d="m-108 26 108 49 109-49v9l-109 51-108-50z" fill="#598e79" stroke="#d2ffe3"/>
+<g transform="matrix(.91 .416 -.91 .416 0 -24)" stroke="#d2ffe3" fill="#a9ebcc"><rect x="0" y="0" width="119" height="119" rx="4"/>
+<g stroke="#3f715d" fill="none" stroke-width="2"><rect x="13" y="15" width="94" height="87" rx="3"/><path d="M13 31h94m-74 0v71"/><rect x="41" y="42" width="23" height="21" rx="2" fill="#7bb99a"/><rect x="72" y="42" width="24" height="21" rx="2"/><path d="M41 74h50M41 83h34M20 22h3m5 0h3"/></g>
+</g></g><g font-family="monospace" font-size="12" fill="#c2d6cf"><path d="M254 100h38l14-14h11m-63 73h38l14-14h11m-63 72h38l14-14h11" fill="none" stroke="#81a69e"/><text x="320" y="89">React</text><text x="320" y="148">Spring Boot</text><text x="320" y="206">PostgreSQL</text></g>
+<g fill="none" stroke="#7caca0"><path d="M12 22V12h10m396 0h10v10M12 280v10h10m396 0h10v-10"/></g></svg><a class="diagram-foot" href="casos/agendafacil.html"><span><i></i>Fluxo de uma reserva</span><span>Ver estudo ↗</span></a></figure></section>
+<div class="stack"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zm13 1h2a3 3 0 0 1-2 6M3 22h15M8 7c-3-3 3-3 0-6m5 6c-2-2 2-3 1-5"/></svg> Java</span><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14C4 5 14 8 20 2c1 10-2 17-11 17-3 0-5-2-6-5zm0 7c3-5 8-7 12-10"/></svg> Spring Boot</span><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="3"/><path d="M5 9h7m-3.5 0v9m10-9c-5-2-6 4-2 4 4 1 3 6-2 5"/></svg> TypeScript</span><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="11" ry="4"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1"/></svg> React</span><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg> PostgreSQL</span></div>
+<section id="projetos"><div class="section-head"><div class="kicker">PORTFÓLIO</div><h2>Projetos em destaque</h2><p>Três projetos pessoais, com decisões técnicas que você pode conferir no código.</p></div>
+<div class="cards"><article class="project" id="agendafacil"><a class="preview preview-1" href="casos/agendafacil.html" aria-label="Como evitar a reserva dupla?"><img src="assets/agenda.webp" alt="Agenda de demonstração com atendimento e intervalo bloqueado." width="600" height="380" loading="lazy"></a>
+<div class="card-body"><span class="kicker">Agendamentos</span><h3>AgendaFácil</h3><p>Clientes escolhem um serviço e reservam um horário. A agenda do profissional continua consistente mesmo quando duas reservas disputam o mesmo intervalo.</p><div class="tags"><span>Java 21</span><span>Spring Boot</span><span>React</span><span>PostgreSQL</span></div><a class="case-link" href="casos/agendafacil.html">Estudo de caso <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></article><article class="project" id="trilha"><a class="preview preview-2" href="casos/processo-seletivo.html" aria-label="Quando etapa e histórico precisam concordar"><img src="assets/trilha.webp" alt="Funil da vaga com candidaturas fictícias agrupadas por etapa." width="600" height="380" loading="lazy"></a>
+<div class="card-body"><span class="kicker">Recrutamento e seleção</span><h3>Trilha</h3><p>Recrutadores movimentam candidaturas pelo funil. Cada mudança de etapa gera um registro que o candidato pode acompanhar.</p><div class="tags"><span>Java 21</span><span>Spring Boot</span><span>TypeScript</span><span>PostgreSQL</span></div><a class="case-link" href="casos/processo-seletivo.html">Estudo de caso <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></article><article class="project" id="equipedesk"><a class="preview preview-3" href="casos/equipedesk.html" aria-label="Quem pode ver e mover um chamado?"><img src="assets/equipe.webp" alt="Quadro de chamados do ambiente demonstrativo do EquipeDesk." width="600" height="380" loading="lazy"></a>
+<div class="card-body"><span class="kicker">Atendimento multiempresa</span><h3>EquipeDesk</h3><p>Equipes compartilham uma plataforma de chamados. A empresa, o papel e a versão do registro determinam quem pode ler ou alterar cada atendimento.</p><div class="tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span></div><a class="case-link" href="casos/equipedesk.html">Estudo de caso <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></article></div>
+<h3 class="subhead">Projetos complementares</h3>
+<article class="minor"><strong>TicketNow</strong><p>Catálogo de eventos com busca e carrinho simulado. O servidor consulta a Ticketmaster quando a integração está configurada.</p><div><a href="https://ticketnow-lilac.vercel.app">Site ↗</a> · <a href="https://github.com/kaua-chavesvk/ticketnow-portifolio">Código ↗</a> · <a href="https://kaua-chavesvk.github.io/ticketnow-portifolio/">Demo ↗</a></div></article><article class="minor"><strong>Currículo Web</strong><p>Site estático bilíngue com páginas acessíveis, metadados de busca e currículo em PDF gerado a partir dos mesmos dados.</p><div><a href="https://kaua-chavesvk.github.io/web-curiculo/">Site ↗</a> · <a href="https://github.com/kaua-chavesvk/web-curiculo">Código ↗</a></div></article></section>
+<section id="perfil" class="split"><div><div class="kicker">TRAJETÓRIA</div><h2 id="sobre">Sobre mim</h2><p>Atuar em engenharia de software, desenvolvimento full-stack ou back-end, ou análise de tecnologia em nível júnior. Tenho interesse em sistemas financeiros e aplicações de inteligência artificial.</p></div><div class="timeline"><article><span class="kicker">EXPERIÊNCIA ATUAL</span><h3>Estagiário de Tecnologia da Informação</h3></article><article><span class="kicker">FORMAÇÃO EM ANDAMENTO</span><h3>Análise e Desenvolvimento de Sistemas</h3><p>Centro Universitário Fametro — Unifametro</p></article></div></section>
+<section id="competencias" class="split"><div><div class="kicker">EVIDÊNCIAS</div><h2>Competências técnicas</h2><p>Selecione uma tecnologia para abrir os arquivos em que ela aparece.</p><p class="study"><b>Em estudo</b> · Python</p></div><div class="skill-panel"><label for="skill">Aplicado em projetos</label><select id="skill"><optgroup label="Linguagens"><option>Java</option><option>Java 21</option><option>JavaScript</option><option>TypeScript</option><option>SQL</option></optgroup><optgroup label="Back-end"><option>Spring Boot</option><option>Spring Security</option><option>APIs REST</option><option>JPA</option><option>Maven</option><option>MapStruct</option><option>JWT</option><option>Node.js</option></optgroup><optgroup label="Front-end"><option>React</option><option>Next.js</option><option>HTML5</option><option>CSS3</option><option>Tailwind CSS</option><option>Material UI</option><option>TanStack Query</option><option>Internacionalização</option></optgroup><optgroup label="Dados"><option selected>PostgreSQL</option><option>Supabase</option><option>Neon</option><option>Redis</option><option>Flyway</option></optgroup><optgroup label="DevOps"><option>Docker</option><option>Docker Compose</option><option>GitHub Actions</option><option>CI/CD</option><option>Nginx</option><option>Vercel</option></optgroup><optgroup label="Qualidade"><option>Testes de domínio</option><option>Testes de integração</option><option>MockMvc</option><option>Testcontainers</option><option>Vitest</option><option>ESLint</option><option>Prettier</option></optgroup><optgroup label="Segurança"><option>RLS</option><option>RBAC</option><option>Cookies</option><option>Rate limiting</option></optgroup><optgroup label="Engenharia"><option>Modelagem de domínio</option><option>Transações</option><option>Concorrência</option></optgroup><optgroup label="IA e automação"><option>Codex</option></optgroup></select>
+<div class="result-list" aria-live="polite"><div class="result" data-skills="Java 21|Spring Boot|Maven|JPA|Flyway" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/backend/pom.xml">Build Java e dependências de persistência ↗</a></div><div class="result" data-skills="SQL|PostgreSQL|Flyway|Transações"><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/backend/src/main/resources/db/migration/V4__agendamento.sql">Exclusão de intervalos ativos sobrepostos por profissional ↗</a></div><div class="result" data-skills="Java|Spring Boot|APIs REST|Transações|Concorrência" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/backend/src/main/java/br/com/agendafacil/agendamento/ReservasController.java">Revalidação do horário sob bloqueio e conversão do conflito em erro de negócio ↗</a></div><div class="result" data-skills="Modelagem de domínio|JPA" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/backend/src/main/java/br/com/agendafacil/profissional/AgendaService.java">Validação de períodos semanais e bloqueios por titular ↗</a></div><div class="result" data-skills="JWT|Spring Security" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/backend/src/main/java/br/com/agendafacil/shared/config/JwtFilter.java">Autenticação da requisição a partir da sessão ↗</a></div><div class="result" data-skills="Cookies|APIs REST" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/backend/src/main/java/br/com/agendafacil/auth/AuthController.java">Cookie HttpOnly com SameSite e configuração Secure ↗</a></div><div class="result" data-skills="React|TypeScript|Material UI|TanStack Query" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/frontend/src/main.tsx">Interface com provedores de tema e cache de consultas ↗</a></div><div class="result" data-skills="MockMvc|Testcontainers|Testes de integração" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/backend/src/test/java/br/com/agendafacil/profissional/CatalogoIntegrationTest.java">Exercício da API com PostgreSQL em contêiner ↗</a></div><div class="result" data-skills="Vitest" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/frontend/src/features/profissionais/Catalogo.test.tsx">Comportamento da interface de catálogo ↗</a></div><div class="result" data-skills="Docker|Docker Compose" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/compose.yaml">Composição local da API, interface, correio e banco ↗</a></div><div class="result" data-skills="Nginx" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/frontend/nginx.conf.template">Configuração do servidor da interface ↗</a></div><div class="result" data-skills="GitHub Actions|CI/CD|ESLint|Prettier" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/.github/workflows/ci.yml">Testes, build e publicação condicionada à main ↗</a></div><div class="result" data-skills="Vercel" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/vercel.json">Roteamento entre interface e API ↗</a></div><div class="result" data-skills="Neon" hidden><b>AgendaFácil</b><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/backend/src/main/resources/application-prod.yml">Conexão PostgreSQL com variáveis da integração e TLS ↗</a></div><div class="result" data-skills="Java|Spring Boot|Transações|Modelagem de domínio" hidden><b>Trilha</b><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/src/main/java/br/dev/selecao/candidatura/CandidaturasService.java">Mudança de etapa e inserção do histórico na mesma transação ↗</a></div><div class="result" data-skills="Concorrência|JPA" hidden><b>Trilha</b><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/src/main/java/br/dev/selecao/comum/Banco.java">Bloqueio de escrita durante a leitura da entidade ↗</a></div><div class="result" data-skills="Java 21|Maven" hidden><b>Trilha</b><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/pom.xml">Configuração de compilação e dependências ↗</a></div><div class="result" data-skills="MapStruct" hidden><b>Trilha</b><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/src/main/java/br/dev/selecao/candidatura/CandidaturaMapper.java">Mapeamento de candidaturas para respostas ↗</a></div><div class="result" data-skills="PostgreSQL|SQL|Flyway"><b>Trilha</b><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/src/main/resources/db/migration/V1__schema.sql">Vagas, candidaturas e histórico relacional ↗</a></div><div class="result" data-skills="React|TypeScript" hidden><b>Trilha</b><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/frontend/src/Workspace.tsx">Interface de trabalho do recrutador ↗</a></div><div class="result" data-skills="Testes de domínio" hidden><b>Trilha</b><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/src/test/java/br/dev/selecao/DominioTest.java">Tabela independente de transições permitidas ↗</a></div><div class="result" data-skills="GitHub Actions|Docker Compose" hidden><b>Trilha</b><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/.github/workflows/ci.yml">Maven, auditoria, demo no navegador e smoke test HTTP ↗</a></div><div class="result" data-skills="Codex" hidden><b>Trilha</b><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/README.md">Autoria da revisão, testes, documentação e captura da demo ↗</a></div><div class="result" data-skills="SQL|PostgreSQL|Supabase|RLS|RBAC|Concorrência|Transações"><b>EquipeDesk</b><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/supabase/migrations/202611110001_initial.sql">Políticas por associação e papel, eventos e versão do chamado ↗</a></div><div class="result" data-skills="Redis|Rate limiting" hidden><b>EquipeDesk</b><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/src/lib/rate-limit.ts">Contadores com expiração via API Redis REST ↗</a></div><div class="result" data-skills="Supabase|TypeScript" hidden><b>EquipeDesk</b><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/src/lib/ticket-queries.ts">Paginação, busca e filtros na consulta ao banco ↗</a></div><div class="result" data-skills="Internacionalização" hidden><b>EquipeDesk</b><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/src/features/i18n/translate.ts">Seleção e tradução de mensagens ↗</a></div><div class="result" data-skills="Testes de integração|RLS" hidden><b>EquipeDesk</b><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/supabase/tests/isolation.test.sql">Testes de isolamento entre empresas ↗</a></div><div class="result" data-skills="React|TypeScript" hidden><b>EquipeDesk</b><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/src/features/tickets/ticket-board.tsx">Quadro interativo de chamados ↗</a></div><div class="result" data-skills="Next.js|APIs REST" hidden><b>EquipeDesk</b><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/src/app/api/empresas/%5Bslug%5D/%5B%5B...resource%5D%5D/route.ts">Rotas de operações por empresa ↗</a></div><div class="result" data-skills="Tailwind CSS" hidden><b>EquipeDesk</b><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/src/app/globals.css">Importação e estilos de interface ↗</a></div><div class="result" data-skills="GitHub Actions" hidden><b>EquipeDesk</b><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/.github/workflows/ci.yml">Supabase local, políticas e jornadas no navegador ↗</a></div><div class="result" data-skills="JavaScript|Node.js|APIs REST" hidden><b>TicketNow</b><a href="https://github.com/kaua-chavesvk/ticketnow-portifolio/blob/e82e8087d56c07a564333b869b5ed2253aa64979/server.js">Consulta à Discovery API da Ticketmaster no servidor ↗</a></div><div class="result" data-skills="CSS3" hidden><b>TicketNow</b><a href="https://github.com/kaua-chavesvk/ticketnow-portifolio/blob/e82e8087d56c07a564333b869b5ed2253aa64979/public/styles.css">Layout do catálogo em diferentes larguras ↗</a></div><div class="result" data-skills="HTML5" hidden><b>Currículo Web</b><a href="https://github.com/kaua-chavesvk/web-curiculo/blob/872fd6739bd1790c33b122e8e70ac21dcaf11995/index.html">Estrutura semântica do currículo original ↗</a></div><div class="result" data-skills="CSS3" hidden><b>Currículo Web</b><a href="https://github.com/kaua-chavesvk/web-curiculo/blob/872fd6739bd1790c33b122e8e70ac21dcaf11995/styles.css">Estilos responsivos do currículo original ↗</a></div></div><a class="matrix" href="evidencias.html">Matriz de evidências ↗</a></div></section>
+<section id="engenharia"><div class="section-head"><div class="kicker">PRÁTICA APLICADA</div><h2>Engenharia de software</h2></div><div class="practices"><article><h3>Arquitetura de aplicações</h3><p>No AgendaFácil, o cliente React consulta uma API Java. Reservas e disponibilidade compartilham as regras de horário no servidor.</p><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/frontend/src/main.tsx">Ver evidência ↗</a></article><article><h3>Segurança e autorização</h3><p>No EquipeDesk, a associação à empresa e o papel do usuário limitam quais chamados uma consulta devolve.</p><a href="https://github.com/kaua-chavesvk/equipedesk/blob/21a4114bb951b8d84e93fbee611afca19bbaf736/supabase/migrations/202611110001_initial.sql">Ver evidência ↗</a></article><article><h3>Qualidade e testes</h3><p>No Trilha, uma tabela de resultados esperados verifica as transições do funil independentemente da implementação.</p><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/src/test/java/br/dev/selecao/DominioTest.java">Ver evidência ↗</a></article><article><h3>Banco e transações</h3><p>O Trilha grava a nova etapa e o evento de histórico juntos. Uma falha reverte a operação inteira.</p><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/src/main/java/br/dev/selecao/candidatura/CandidaturasService.java">Ver evidência ↗</a></article><article><h3>Automação e CI/CD</h3><p>O AgendaFácil exige verificações de infraestrutura, API e interface antes de publicar a main.</p><a href="https://github.com/kaua-chavesvk/agendafacil/blob/d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673/.github/workflows/ci.yml">Ver evidência ↗</a></article><article><h3>IA no desenvolvimento</h3><p>O README do Trilha atribui ao Codex refatorações, testes, documentação e a captura da demo. A revisão humana das regras e a execução dos testes orientam a validação das sugestões.</p><a href="https://github.com/kaua-chavesvk/processo-seletivo/blob/c4fc0700502226b8971bfcaff97538cb438eaad0/README.md">Ver evidência ↗</a></article></div>
+<div class="pipeline"><b>AgendaFácil · CI/CD</b><div><span>GitHub</span> → <span>Compose + testes da API e interface</span> → <span>Build validado</span> → <span>Vercel · main</span></div></div></section>
+<section id="atividade" class="split"><div><div class="kicker">GITHUB</div><h2>Atividade pública</h2><p>Último push dos repositórios selecionados, conforme o retrato usado no build.</p></div><div><a class="activity" href="https://github.com/kaua-chavesvk/web-curiculo"><strong>web-curiculo</strong><span>CSS</span><time datetime="2026-12-05T02:17:08Z">2026-12-05</time></a><a class="activity" href="https://github.com/kaua-chavesvk/agendafacil"><strong>agendafacil</strong><span>Java</span><time datetime="2026-12-04T16:39:23Z">2026-12-04</time></a><a class="activity" href="https://github.com/kaua-chavesvk/processo-seletivo"><strong>processo-seletivo</strong><span>Java</span><time datetime="2026-12-03T04:01:36Z">2026-12-03</time></a><a class="activity" href="https://github.com/kaua-chavesvk/equipedesk"><strong>equipedesk</strong><span>TypeScript</span><time datetime="2026-11-26T14:44:23Z">2026-11-26</time></a><a class="activity" href="https://github.com/kaua-chavesvk/ticketnow-portifolio"><strong>ticketnow-portifolio</strong><span>JavaScript</span><time datetime="2026-11-19T13:44:09Z">2026-11-19</time></a></div></section>
+<section id="contato" class="contact split"><div><div class="kicker">CONTATO</div><h2>Vamos conversar?</h2><p>Aberto a oportunidades júnior em tecnologia e engenharia de software.</p></div><div><a class="email" href="mailto:kauasilva2426@gmail.com">kauasilva2426@gmail.com ↗</a><div class="contacts"><a href="https://wa.me/5585991254205">WhatsApp ↗</a><a href="https://github.com/kaua-chavesvk">GitHub ↗</a><a href="https://instagram.com/kaua.chavex">Instagram ↗</a></div></div></section>
+</main>
+<footer><div class="wrap bar"><b>Kauã Chaves</b><span>Fortaleza · Brasil</span><a href="#main">Voltar ao início ↑</a></div></footer></body></html>
