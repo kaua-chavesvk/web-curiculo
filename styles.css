@@ -269,10 +269,7 @@ h1 em {
   font-size: 13px;
   color: var(--muted);
 }
-.byline img {
-  border-radius: 50%;
-  object-fit: cover;
-}
+
 .byline a,
 .byline span {
   gap: 5px;
@@ -280,7 +277,25 @@ h1 em {
 .byline a {
   padding: 10px 2px;
 }
+.hero-portrait {
+  width: min(100%, 352px);
+  justify-self: center;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow:
+    8px 8px 0 -1px var(--raised),
+    8px 8px 0 0 var(--line);
+}
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
 .system {
+  margin-bottom: 28px;
   background: #142022;
   color: #d5e4dc;
   border: 1px solid #3d5451;
@@ -659,7 +674,41 @@ footer a {
     grid-template-columns: 1fr;
   }
   .hero {
-    gap: 26px;
+    grid-template-columns: minmax(0, 1fr) clamp(108px, 34vw, 174px);
+    column-gap: 14px;
+    row-gap: 0;
+  }
+  .hero .intro {
+    display: contents;
+  }
+  .hero-identity {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .hero-identity h1 {
+    font-size: clamp(38px, 10vw, 64px);
+    margin: 12px 0 0;
+  }
+  .hero-identity h1 em {
+    display: block;
+  }
+  .hero-portrait {
+    grid-column: 2;
+    grid-row: 1;
+    padding: 3px;
+    border-radius: 14px;
+  }
+  .hero-portrait img {
+    border-radius: 10px;
+  }
+  .hero .profession,
+  .hero .lede,
+  .hero .actions,
+  .hero .byline {
+    grid-column: 1 / -1;
+  }
+  .hero .profession {
+    margin-top: 22px;
   }
   .system {
     max-width: 520px;
@@ -749,10 +798,7 @@ footer a {
   .controls {
     gap: 2px;
   }
-  .byline img {
-    width: 28px;
-    height: 28px;
-  }
+
   .cards {
     gap: 20px;
   }
