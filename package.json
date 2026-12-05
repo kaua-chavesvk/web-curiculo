@@ -1,0 +1,18 @@
+{
+  "name": "kaua-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/browser.test.mjs",
+    "lint": "prettier --check script.js tests/*.mjs styles.css",
+    "format": "prettier --write script.js tests/*.mjs styles.css"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "html-validate": "11.25.0",
+    "lighthouse": "13.7.0",
+    "playwright-core": "1.65.2",
+    "prettier": "3.10.2"
+  }
+}

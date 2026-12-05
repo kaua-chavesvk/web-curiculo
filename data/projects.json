@@ -1,0 +1,754 @@
+[
+  {
+    "repo": "agendafacil",
+    "name": "AgendaFácil",
+    "revision": "d8b6a1c7ccfc8c4d44ba1ea7141691fd3dc12673",
+    "category": {
+      "pt": "Agendamentos",
+      "en": "Scheduling"
+    },
+    "description": {
+      "pt": "Clientes escolhem um serviço e reservam um horário. A agenda do profissional continua consistente mesmo quando duas reservas disputam o mesmo intervalo.",
+      "en": "Customers select a service and book a time. The professional’s calendar stays consistent when two bookings compete for the same slot."
+    },
+    "stack": [
+      "Java 21",
+      "Spring Boot",
+      "React",
+      "PostgreSQL"
+    ],
+    "app": "https://agendafacil-blush.vercel.app",
+    "photo": "agenda.webp",
+    "alt": {
+      "pt": "Agenda de demonstração com atendimento e intervalo bloqueado.",
+      "en": "Demo schedule showing a booking and a blocked interval."
+    },
+    "caseTitle": {
+      "pt": "Como evitar a reserva dupla?",
+      "en": "How do you prevent double booking?"
+    },
+    "evidence": [
+      {
+        "skills": [
+          "Java 21",
+          "Spring Boot",
+          "Maven",
+          "JPA",
+          "Flyway"
+        ],
+        "path": "backend/pom.xml",
+        "feature": {
+          "pt": "Build Java e dependências de persistência",
+          "en": "Java build and persistence dependencies"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "SQL",
+          "PostgreSQL",
+          "Flyway",
+          "Transações"
+        ],
+        "path": "backend/src/main/resources/db/migration/V4__agendamento.sql",
+        "feature": {
+          "pt": "Exclusão de intervalos ativos sobrepostos por profissional",
+          "en": "Exclusion constraint on overlapping active bookings"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Java",
+          "Spring Boot",
+          "APIs REST",
+          "Transações",
+          "Concorrência"
+        ],
+        "path": "backend/src/main/java/br/com/agendafacil/agendamento/ReservasController.java",
+        "feature": {
+          "pt": "Revalidação do horário sob bloqueio e conversão do conflito em erro de negócio",
+          "en": "Slot recheck under lock and domain-level conflict response"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Modelagem de domínio",
+          "JPA"
+        ],
+        "path": "backend/src/main/java/br/com/agendafacil/profissional/AgendaService.java",
+        "feature": {
+          "pt": "Validação de períodos semanais e bloqueios por titular",
+          "en": "Weekly availability and owner-scoped blocks"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "JWT",
+          "Spring Security"
+        ],
+        "path": "backend/src/main/java/br/com/agendafacil/shared/config/JwtFilter.java",
+        "feature": {
+          "pt": "Autenticação da requisição a partir da sessão",
+          "en": "Session-based request authentication"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Cookies",
+          "APIs REST"
+        ],
+        "path": "backend/src/main/java/br/com/agendafacil/auth/AuthController.java",
+        "feature": {
+          "pt": "Cookie HttpOnly com SameSite e configuração Secure",
+          "en": "HttpOnly cookie with SameSite and Secure settings"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "React",
+          "TypeScript",
+          "Material UI",
+          "TanStack Query"
+        ],
+        "path": "frontend/src/main.tsx",
+        "feature": {
+          "pt": "Interface com provedores de tema e cache de consultas",
+          "en": "UI with theme and query-cache providers"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "MockMvc",
+          "Testcontainers",
+          "Testes de integração"
+        ],
+        "path": "backend/src/test/java/br/com/agendafacil/profissional/CatalogoIntegrationTest.java",
+        "feature": {
+          "pt": "Exercício da API com PostgreSQL em contêiner",
+          "en": "API integration tests against containerized PostgreSQL"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Vitest"
+        ],
+        "path": "frontend/src/features/profissionais/Catalogo.test.tsx",
+        "feature": {
+          "pt": "Comportamento da interface de catálogo",
+          "en": "Catalogue UI behavior"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Docker",
+          "Docker Compose"
+        ],
+        "path": "compose.yaml",
+        "feature": {
+          "pt": "Composição local da API, interface, correio e banco",
+          "en": "Local API, UI, mail and database services"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Nginx"
+        ],
+        "path": "frontend/nginx.conf.template",
+        "feature": {
+          "pt": "Configuração do servidor da interface",
+          "en": "Frontend server configuration"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "GitHub Actions",
+          "CI/CD",
+          "ESLint",
+          "Prettier"
+        ],
+        "path": ".github/workflows/ci.yml",
+        "feature": {
+          "pt": "Testes, build e publicação condicionada à main",
+          "en": "Tests, build and deployment gated on main"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Vercel"
+        ],
+        "path": "vercel.json",
+        "feature": {
+          "pt": "Roteamento entre interface e API",
+          "en": "Routing between the frontend and API"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Neon"
+        ],
+        "path": "backend/src/main/resources/application-prod.yml",
+        "feature": {
+          "pt": "Conexão PostgreSQL com variáveis da integração e TLS",
+          "en": "PostgreSQL connection using integration variables and TLS"
+        },
+        "kind": "implementation"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "text": {
+          "pt": "A disponibilidade exibida ao cliente pode mudar entre a consulta e a confirmação. O objetivo é vender o horário uma única vez e permitir cancelamentos sem perder o histórico.",
+          "en": "Availability can change between browsing and confirmation. The goal is to reserve a slot once and retain its history after cancellation."
+        }
+      },
+      {
+        "key": "flow",
+        "text": {
+          "pt": "O profissional cadastra serviços, faixas semanais e bloqueios. O cliente consulta uma data, escolhe o serviço e envia a reserva. A API recalcula os horários dentro da transação.",
+          "en": "The professional sets services, weekly hours and blocked intervals. A customer selects a date and service, then submits a booking. The API recalculates available slots inside the transaction."
+        }
+      },
+      {
+        "key": "data",
+        "text": {
+          "pt": "Cada agendamento referencia cliente, profissional e serviço. Início e fim formam um intervalo [início, fim), permitindo atendimentos consecutivos. O PostgreSQL exclui sobreposições para o mesmo profissional enquanto a reserva não estiver cancelada.",
+          "en": "Each booking references a customer, professional and service. The half-open time range permits back-to-back appointments. PostgreSQL excludes overlaps for the same professional while a booking is active."
+        }
+      },
+      {
+        "key": "choice",
+        "text": {
+          "pt": "O bloqueio no titular serializa alterações concorrentes daquela agenda. A restrição GiST também protege a gravação no banco. O custo é a espera entre alterações do mesmo profissional e a dependência de um recurso específico do PostgreSQL.",
+          "en": "A lock on the owner serializes concurrent changes to one schedule. A GiST constraint also protects the database write. The trade-off is waiting between updates to that professional and relying on a PostgreSQL-specific feature."
+        }
+      },
+      {
+        "key": "safety",
+        "text": {
+          "pt": "A API verifica o perfil de cliente para reservar e a titularidade para editar a agenda. A sessão usa um cookie HttpOnly, com SameSite estrito e Secure configurável.",
+          "en": "The API checks the customer role for bookings and ownership for schedule edits. Sessions use an HttpOnly cookie with strict SameSite and configurable Secure."
+        }
+      },
+      {
+        "key": "tests",
+        "text": {
+          "pt": "Testes de horários cobrem intervalos. MockMvc e Testcontainers exercitam a API com PostgreSQL. No Compose, o navegador percorre reserva e cancelamento antes do deploy condicional na Vercel.",
+          "en": "Slot tests cover intervals. MockMvc and Testcontainers exercise the API with PostgreSQL. In Compose, a browser runs booking and cancellation before the conditional Vercel deployment."
+        }
+      },
+      {
+        "key": "next",
+        "text": {
+          "pt": "A proteção contra sobreposição é verificável no esquema. O tempo de espera sob alta disputa continua sem medição nesta auditoria. Uma próxima experiência seria medir a latência de confirmações simultâneas para uma agenda.",
+          "en": "The schema makes overlap protection verifiable. Wait times under heavy contention were not measured in this audit. A next experiment would measure simultaneous booking latency for one calendar."
+        }
+      }
+    ],
+    "layers": [
+      "React + TypeScript",
+      "Spring Boot",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "repo": "processo-seletivo",
+    "name": "Trilha",
+    "revision": "c4fc0700502226b8971bfcaff97538cb438eaad0",
+    "category": {
+      "pt": "Recrutamento e seleção",
+      "en": "Recruitment"
+    },
+    "description": {
+      "pt": "Recrutadores movimentam candidaturas pelo funil. Cada mudança de etapa gera um registro que o candidato pode acompanhar.",
+      "en": "Recruiters move applications through a hiring pipeline. Each stage change creates a record the applicant can follow."
+    },
+    "stack": [
+      "Java 21",
+      "Spring Boot",
+      "TypeScript",
+      "PostgreSQL"
+    ],
+    "app": "https://trilha-selecao-app.vercel.app",
+    "photo": "trilha.webp",
+    "alt": {
+      "pt": "Funil da vaga com candidaturas fictícias agrupadas por etapa.",
+      "en": "Demo hiring board with fictional applications grouped by stage."
+    },
+    "caseTitle": {
+      "pt": "Quando etapa e histórico precisam concordar",
+      "en": "Keeping stages and history in sync"
+    },
+    "evidence": [
+      {
+        "skills": [
+          "Java",
+          "Spring Boot",
+          "Transações",
+          "Modelagem de domínio"
+        ],
+        "path": "src/main/java/br/dev/selecao/candidatura/CandidaturasService.java",
+        "feature": {
+          "pt": "Mudança de etapa e inserção do histórico na mesma transação",
+          "en": "Stage change and history insert within one transaction"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Concorrência",
+          "JPA"
+        ],
+        "path": "src/main/java/br/dev/selecao/comum/Banco.java",
+        "feature": {
+          "pt": "Bloqueio de escrita durante a leitura da entidade",
+          "en": "Write lock when loading an entity"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Java 21",
+          "Maven"
+        ],
+        "path": "pom.xml",
+        "feature": {
+          "pt": "Configuração de compilação e dependências",
+          "en": "Compiler and dependency configuration"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "MapStruct"
+        ],
+        "path": "src/main/java/br/dev/selecao/candidatura/CandidaturaMapper.java",
+        "feature": {
+          "pt": "Mapeamento de candidaturas para respostas",
+          "en": "Maps applications to response objects"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "PostgreSQL",
+          "SQL",
+          "Flyway"
+        ],
+        "path": "src/main/resources/db/migration/V1__schema.sql",
+        "feature": {
+          "pt": "Vagas, candidaturas e histórico relacional",
+          "en": "Relational jobs, applications and history"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "React",
+          "TypeScript"
+        ],
+        "path": "frontend/src/Workspace.tsx",
+        "feature": {
+          "pt": "Interface de trabalho do recrutador",
+          "en": "Recruiter workspace"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Testes de domínio"
+        ],
+        "path": "src/test/java/br/dev/selecao/DominioTest.java",
+        "feature": {
+          "pt": "Tabela independente de transições permitidas",
+          "en": "Independent table of allowed transitions"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "GitHub Actions",
+          "Docker Compose"
+        ],
+        "path": ".github/workflows/ci.yml",
+        "feature": {
+          "pt": "Maven, auditoria, demo no navegador e smoke test HTTP",
+          "en": "Maven, audit, browser demo and HTTP smoke test"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Codex"
+        ],
+        "path": "README.md",
+        "feature": {
+          "pt": "Autoria da revisão, testes, documentação e captura da demo",
+          "en": "Attribution for refactoring, tests, documentation and demo recording"
+        },
+        "kind": "documentation"
+      }
+    ],
+    "demo": "https://trilha-processo-seletivo.vercel.app",
+    "sections": [
+      {
+        "key": "problem",
+        "text": {
+          "pt": "Uma mudança no funil precisa fazer sentido para quem recruta e para quem se candidatou. Um histórico incompleto deixaria o candidato sem saber por que sua etapa mudou.",
+          "en": "A pipeline change must make sense to both recruiter and applicant. An incomplete history would leave the applicant unable to explain a stage change."
+        }
+      },
+      {
+        "key": "flow",
+        "text": {
+          "pt": "O candidato envia o currículo para uma vaga publicada. O recrutador consulta o funil da empresa, escolhe uma transição e registra uma observação. O candidato consulta a linha do tempo.",
+          "en": "An applicant submits a résumé for a published job. A recruiter opens the company pipeline, chooses a transition and adds a note. The applicant can then read the timeline."
+        }
+      },
+      {
+        "key": "data",
+        "text": {
+          "pt": "Vagas relacionam empresas a candidaturas. O histórico guarda etapa anterior, próxima etapa, autor, observação e instante. A API usa MapStruct para expor os dados em DTOs.",
+          "en": "Jobs connect companies to applications. History records the previous and next stages, actor, note and timestamp. The API uses MapStruct to expose response DTOs."
+        }
+      },
+      {
+        "key": "choice",
+        "text": {
+          "pt": "O serviço bloqueia a candidatura, valida a transição e grava etapa e histórico na mesma transação. Uma falha desfaz ambas as mudanças. Outra decisão sobre a mesma candidatura espera e é validada sobre a etapa atualizada.",
+          "en": "The service locks the application, validates the transition and writes the stage and history in one transaction. A failure rolls both changes back. A second decision waits and is checked against the updated stage."
+        }
+      },
+      {
+        "key": "safety",
+        "text": {
+          "pt": "O recrutador precisa pertencer à empresa da vaga. Tokens ficam na memória da aba. Recarregar exige novo login e renovações simultâneas precisam ser coordenadas.",
+          "en": "Recruiters must belong to the company offering the job. Tokens live in tab memory. Reloading requires a new login and concurrent refreshes need coordination."
+        }
+      },
+      {
+        "key": "tests",
+        "text": {
+          "pt": "Uma tabela independente define as transições esperadas nos testes de domínio. A CI verifica Maven, interface, dependências, a demo e a imagem Docker por HTTP. A aplicação e a demonstração têm configurações separadas na Vercel.",
+          "en": "An independent table defines expected transitions in domain tests. CI checks Maven, the UI, dependencies, the demo and the Docker image over HTTP. The application and demo have separate Vercel configurations."
+        }
+      },
+      {
+        "key": "next",
+        "text": {
+          "pt": "A demo usa as mesmas telas com dados fictícios em memória. Recarregar descarta as mudanças. O estudo documenta como próximo passo observar recrutadores usando a lista por etapa no celular.",
+          "en": "The demo uses the same screens with fictional data in memory. Reloading clears changes. The documented next step is to observe recruiters using the stage list on mobile."
+        }
+      }
+    ],
+    "layers": [
+      "React",
+      "Spring Boot",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "repo": "equipedesk",
+    "name": "EquipeDesk",
+    "revision": "21a4114bb951b8d84e93fbee611afca19bbaf736",
+    "category": {
+      "pt": "Atendimento multiempresa",
+      "en": "Multi-tenant support"
+    },
+    "description": {
+      "pt": "Equipes compartilham uma plataforma de chamados. A empresa, o papel e a versão do registro determinam quem pode ler ou alterar cada atendimento.",
+      "en": "Teams share a support platform. Organization, role and record version determine who can read or update a ticket."
+    },
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "PostgreSQL"
+    ],
+    "app": "https://miakaelsondesk.vercel.app",
+    "photo": "equipe.webp",
+    "alt": {
+      "pt": "Quadro de chamados do ambiente demonstrativo do EquipeDesk.",
+      "en": "Ticket board in the EquipeDesk demo workspace."
+    },
+    "caseTitle": {
+      "pt": "Quem pode ver e mover um chamado?",
+      "en": "Who can view and move a ticket?"
+    },
+    "evidence": [
+      {
+        "skills": [
+          "SQL",
+          "PostgreSQL",
+          "Supabase",
+          "RLS",
+          "RBAC",
+          "Concorrência",
+          "Transações"
+        ],
+        "path": "supabase/migrations/202611110001_initial.sql",
+        "feature": {
+          "pt": "Políticas por associação e papel, eventos e versão do chamado",
+          "en": "Membership and role policies, events and ticket version"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Redis",
+          "Rate limiting"
+        ],
+        "path": "src/lib/rate-limit.ts",
+        "feature": {
+          "pt": "Contadores com expiração via API Redis REST",
+          "en": "Expiring counters through the Redis REST API"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Supabase",
+          "TypeScript"
+        ],
+        "path": "src/lib/ticket-queries.ts",
+        "feature": {
+          "pt": "Paginação, busca e filtros na consulta ao banco",
+          "en": "Database-side search, filters and pagination"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Internacionalização"
+        ],
+        "path": "src/features/i18n/translate.ts",
+        "feature": {
+          "pt": "Seleção e tradução de mensagens",
+          "en": "Message selection and translation"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Testes de integração",
+          "RLS"
+        ],
+        "path": "supabase/tests/isolation.test.sql",
+        "feature": {
+          "pt": "Testes de isolamento entre empresas",
+          "en": "Cross-organization isolation tests"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "React",
+          "TypeScript"
+        ],
+        "path": "src/features/tickets/ticket-board.tsx",
+        "feature": {
+          "pt": "Quadro interativo de chamados",
+          "en": "Interactive support board"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Next.js",
+          "APIs REST"
+        ],
+        "path": "src/app/api/empresas/[slug]/[[...resource]]/route.ts",
+        "feature": {
+          "pt": "Rotas de operações por empresa",
+          "en": "Organization-scoped operation routes"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "Tailwind CSS"
+        ],
+        "path": "src/app/globals.css",
+        "feature": {
+          "pt": "Importação e estilos de interface",
+          "en": "Stylesheet import and UI styling"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "GitHub Actions"
+        ],
+        "path": ".github/workflows/ci.yml",
+        "feature": {
+          "pt": "Supabase local, políticas e jornadas no navegador",
+          "en": "Local Supabase, policy checks and browser journeys"
+        },
+        "kind": "implementation"
+      }
+    ],
+    "sections": [
+      {
+        "key": "problem",
+        "text": {
+          "pt": "Empresas distintas precisam acompanhar chamados em uma plataforma compartilhada. Uma fila só é útil quando mostra os registros permitidos para cada pessoa.",
+          "en": "Different companies need support queues on one platform. A queue is useful only when each person sees the tickets they are permitted to access."
+        }
+      },
+      {
+        "key": "flow",
+        "text": {
+          "pt": "O usuário entra no espaço da empresa e filtra a fila. Ao mover um chamado, envia a versão lida. O comando verifica associação, papel e versão antes de atualizar o registro e gravar o evento.",
+          "en": "A user opens an organization workspace and filters the queue. Moving a ticket submits the version that was read. The command checks membership, role and version before updating the record and writing an event."
+        }
+      },
+      {
+        "key": "data",
+        "text": {
+          "pt": "Organizações e associações conectam usuários a papéis. Chamados referenciam organização, solicitante e atendente. Comentários e eventos mantêm o vínculo com o chamado.",
+          "en": "Organizations and memberships link users to roles. Tickets reference their organization, requester and assignee. Comments and events remain tied to the ticket."
+        }
+      },
+      {
+        "key": "choice",
+        "text": {
+          "pt": "O banco aplica RLS nas leituras e o comando valida autorizações nas escritas. Um cliente com versão antiga recebe conflito e precisa recarregar. Esse custo de interação evita que uma alteração silencie a de outro atendente.",
+          "en": "The database enforces RLS on reads and the command checks authorization on writes. A stale client receives a conflict and must reload. This interaction cost prevents one agent from overwriting another agent’s change."
+        }
+      },
+      {
+        "key": "safety",
+        "text": {
+          "pt": "Solicitantes leem seus próprios chamados na organização. Agentes e administradores podem consultar a fila da empresa. Redis limita requisições e as políticas do banco continuam valendo para acessos pela Data API.",
+          "en": "Requesters can read their own organization tickets. Agents and admins can read the company queue. Redis limits requests and database policies also apply through the Data API."
+        }
+      },
+      {
+        "key": "tests",
+        "text": {
+          "pt": "A CI inicia Supabase local, aplica migrações e verifica isolamento em SQL e por requisições autenticadas. Testes de interface percorrem o modo demonstrativo. A documentação descreve a configuração da Vercel e do Redis Upstash.",
+          "en": "CI starts local Supabase, applies migrations and verifies isolation in SQL and through authenticated requests. Browser tests cover demo mode. The deployment guide describes Vercel and Upstash Redis configuration."
+        }
+      },
+      {
+        "key": "next",
+        "text": {
+          "pt": "Busca e paginação acontecem no banco. A documentação registra pendências de monitoramento e recuperação. Um próximo passo é testar a recuperação do serviço em um ambiente controlado e registrar o tempo observado.",
+          "en": "Search and pagination run in the database. The documentation lists monitoring and recovery as open work. A next step is a controlled recovery rehearsal with measured recovery time."
+        }
+      }
+    ],
+    "layers": [
+      "Next.js",
+      "Supabase RPC / RLS",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "repo": "ticketnow-portifolio",
+    "name": "TicketNow",
+    "revision": "e82e8087d56c07a564333b869b5ed2253aa64979",
+    "category": {
+      "pt": "Integração de APIs",
+      "en": "API integration"
+    },
+    "description": {
+      "pt": "Catálogo de eventos com busca e carrinho simulado. O servidor consulta a Ticketmaster quando a integração está configurada.",
+      "en": "Event catalogue with search and a simulated cart. The server queries Ticketmaster when the integration is configured."
+    },
+    "stack": [
+      "JavaScript",
+      "Node.js"
+    ],
+    "app": "https://ticketnow-lilac.vercel.app",
+    "photo": null,
+    "alt": null,
+    "caseTitle": null,
+    "evidence": [
+      {
+        "skills": [
+          "JavaScript",
+          "Node.js",
+          "APIs REST"
+        ],
+        "path": "server.js",
+        "feature": {
+          "pt": "Consulta à Discovery API da Ticketmaster no servidor",
+          "en": "Server-side Ticketmaster Discovery API request"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "CSS3"
+        ],
+        "path": "public/styles.css",
+        "feature": {
+          "pt": "Layout do catálogo em diferentes larguras",
+          "en": "Responsive catalogue layout"
+        },
+        "kind": "implementation"
+      }
+    ],
+    "demo": "https://kaua-chavesvk.github.io/ticketnow-portifolio/"
+  },
+  {
+    "repo": "web-curiculo",
+    "name": "Currículo Web",
+    "revision": "872fd6739bd1790c33b122e8e70ac21dcaf11995",
+    "category": {
+      "pt": "Portfólio pessoal",
+      "en": "Personal portfolio"
+    },
+    "description": {
+      "pt": "Site estático bilíngue com páginas acessíveis, metadados de busca e currículo em PDF gerado a partir dos mesmos dados.",
+      "en": "Bilingual static site with accessible pages, search metadata and a PDF résumé built from shared data."
+    },
+    "stack": [
+      "HTML5",
+      "CSS3",
+      "JavaScript"
+    ],
+    "app": "https://kaua-chavesvk.github.io/web-curiculo/",
+    "photo": null,
+    "alt": null,
+    "caseTitle": null,
+    "evidence": [
+      {
+        "skills": [
+          "HTML5"
+        ],
+        "path": "index.html",
+        "feature": {
+          "pt": "Estrutura semântica do currículo original",
+          "en": "Semantic structure of the original résumé"
+        },
+        "kind": "implementation"
+      },
+      {
+        "skills": [
+          "CSS3"
+        ],
+        "path": "styles.css",
+        "feature": {
+          "pt": "Estilos responsivos do currículo original",
+          "en": "Original responsive résumé styles"
+        },
+        "kind": "implementation"
+      }
+    ],
+    "nameEn": "Web résumé"
+  }
+]
