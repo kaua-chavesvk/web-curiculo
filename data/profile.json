@@ -16,8 +16,8 @@
     "en": "Full-Stack Software Developer | Software Engineering | Java and TypeScript"
   },
   "summary": {
-    "pt": "Estudante de Análise e Desenvolvimento de Sistemas e estagiário de TI. Desenvolvo aplicações full-stack com Java e TypeScript, da interface às regras que protegem os dados.",
-    "en": "Systems Analysis and Development student and IT intern. I build full-stack applications with Java and TypeScript, from the interface to the rules that protect the data."
+    "pt": "Sou estudante de Análise e Desenvolvimento de Sistemas e estagiário de TI na Metroman. Nos meus projetos pessoais, desenvolvo aplicações full-stack com Java e TypeScript.",
+    "en": "I study Systems Analysis and Development and work as an IT intern at Metroman. In my personal projects, I build full-stack applications with Java and TypeScript."
   },
   "objective": {
     "pt": "Atuar em engenharia de software, desenvolvimento full-stack ou back-end, ou análise de tecnologia em nível júnior. Tenho interesse em sistemas financeiros e aplicações de inteligência artificial.",
@@ -27,9 +27,29 @@
     "pt": "Estagiário de Tecnologia da Informação",
     "en": "Information Technology Intern"
   },
-  "employer": null,
-  "start": null,
-  "duties": [],
+  "employer": "Metroman",
+  "start": {
+    "pt": "Maio de 2026",
+    "en": "May 2026"
+  },
+  "duties": [
+    {
+      "pt": "Presto suporte a colaboradores de diferentes setores, diagnostico problemas de hardware e software e corrijo falhas no Windows.",
+      "en": "I support staff across departments, troubleshoot hardware and software issues, and resolve Windows operating system faults."
+    },
+    {
+      "pt": "Instalo, configuro e mantenho softwares. Também configuro impressoras e periféricos e presto suporte ao seu uso.",
+      "en": "I install, configure and maintain software, and set up and troubleshoot printers and peripherals."
+    },
+    {
+      "pt": "Apoio a manutenção dos sistemas internos, identifico oportunidades de melhoria e desenvolvo soluções para automatizar tarefas operacionais.",
+      "en": "I help maintain internal systems, identify opportunities for improvement and develop tools to automate operational tasks."
+    },
+    {
+      "pt": "Organizo, processo e confiro documentos fiscais eletrônicos. Extraio e valido chaves de acesso de notas fiscais e identifico inconsistências e duplicidades nos dados.",
+      "en": "I organize, process and check electronic tax documents. I extract and validate invoice access keys and identify inconsistent or duplicate data."
+    }
+  ],
   "outcomes": [],
   "degree": {
     "pt": "Análise e Desenvolvimento de Sistemas",
@@ -37,5 +57,9 @@
   },
   "school": "Centro Universitário Fametro — Unifametro",
   "certifications": [],
-  "spokenLanguages": []
+  "spokenLanguages": [],
+  "development": {
+    "pt": "No atendimento às equipes, desenvolvo minha comunicação e aprendo com as necessidades de cada setor. Investigar falhas e conferir dados fiscais exige raciocínio lógico, atenção e organização no dia a dia.",
+    "en": "Supporting teams helps me communicate more clearly and learn how each department works. Investigating faults and checking tax records calls for logical reasoning, attention to detail and organization."
+  }
 }

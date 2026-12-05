@@ -63,12 +63,14 @@ def write_pdf(path, profile, projects, lang):
     line(local(profile["objective"]))
     line(local(profile["summary"]))
     heading(t("Experiência profissional", "Professional experience"))
-    line(local(profile["role"]) + " · " + t("Atual", "Current"), 10, True)
-    for value in [profile["employer"], profile["start"]]:
-        if value:
-            line(escape(value))
+    role = local(profile["role"])
+    if profile["employer"]:
+        role += " · " + escape(profile["employer"])
+    line(role, 11, True, 2)
+    period = local(profile["start"]) + " – " if profile["start"] else ""
+    line(period + t("Atual", "Present"), 10, after=4)
     for item in profile["duties"] + profile["outcomes"]:
-        line(local(item))
+        line("• " + local(item), 10, after=3)
     heading(t("Formação acadêmica", "Education"))
     line(
         local(profile["degree"])

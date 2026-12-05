@@ -187,6 +187,11 @@ def render_language(lang):
             "name": PROFILE["name"],
             "url": PROFILE["site"],
             "jobTitle": local(PROFILE["role"]),
+            **(
+                {"worksFor": {"@type": "Organization", "name": PROFILE["employer"]}}
+                if PROFILE["employer"]
+                else {}
+            ),
             "sameAs": [GITHUB, PROFILE["instagram"]],
             "address": {
                 "@type": "PostalAddress",

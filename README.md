@@ -53,7 +53,7 @@ npm test
 
 Para testar com um Chrome já instalado, defina `CHROME_PATH` com o caminho do executável. Alterações nos JSONs e templates devem ser acompanhadas pelos arquivos estáticos e PDFs regenerados.
 
-**Dados a completar pelo titular.** Em `profile.json`, preencha `employer`, `start`, `duties` e `outcomes` apenas com fatos confirmados sobre o estágio. As duas listas recebem objetos com as chaves `pt` e `en`. O build omite campos vazios. O endereço de LinkedIn depende de confirmação. Certificações e níveis de idiomas permanecem sem registros. Python está em estudo conforme o currículo anterior.
+**Experiência profissional.** O titular confirmou o estágio de TI na Metroman desde maio de 2026. Em `data/profile.json`, `employer` contém a empresa, `start` contém o mês e o ano nos dois idiomas e `duties` reúne as atribuições. Use `outcomes` para resultados confirmados. Os textos localizados têm as chaves `pt` e `en`. O endereço de LinkedIn depende de confirmação. Certificações e níveis de idiomas permanecem sem registros. Python está em estudo conforme o currículo anterior.
 
 **Atualizar atividade.** Execute `python scripts/activity.py` antes do build para atualizar o retrato dos repositórios públicos selecionados. A consulta é feita no ambiente de build. Em caso de erro ou resposta incompleta, o script preserva o retrato anterior. Visitantes recebem HTML pronto.
 

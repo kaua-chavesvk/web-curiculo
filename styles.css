@@ -472,6 +472,22 @@ footer a,
 .timeline article + article {
   padding-top: 16px;
 }
+.development {
+  margin-top: 1em;
+}
+.employment-meta strong {
+  color: var(--fg);
+}
+.duties {
+  padding-inline-start: 1.15em;
+  color: var(--muted);
+}
+.duties li + li {
+  margin-top: 0.5em;
+}
+.duties li::marker {
+  color: var(--accent);
+}
 .timeline h3 {
   margin: 10px 0;
 }

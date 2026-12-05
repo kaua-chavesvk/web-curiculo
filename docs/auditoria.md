@@ -19,7 +19,7 @@ Os seis registros retornaram `fork: false` e `archived: false`. A atividade é d
 - **Trilha.** O serviço transacional valida a transição e registra seu histórico. A leitura com bloqueio pessimista protege a disputa pela mesma candidatura. A autorização verifica papel e vínculo com a empresa. O esquema relacional, mapeadores MapStruct e testes de domínio sustentam o caso. A CI valida Maven, dependências, demo e imagem Docker. A demonstração em memória e a aplicação com API têm endereços distintos. A documentação de segurança e o histórico de autoria identificam a participação do Codex na revisão.
 - **EquipeDesk.** O App Router atende consultas e comandos por empresa. Políticas RLS limitam leituras, funções SQL validam ações e a versão protege atualizações concorrentes. Há paginação no banco, dicionários de idioma, Redis REST para limitar requisições e testes de isolamento. A documentação registra Supabase, Vercel e Upstash, com pendências de observabilidade e recuperação.
 - **TicketNow.** O servidor Node consulta a Discovery API quando a chave está configurada. A apresentação estática tem catálogo e carrinho simulados. Testes cobrem modelo, servidor e publicação. Uma compra real e o estado da credencial em produção ficaram fora do escopo.
-- **Currículo e perfil.** O site anterior já tinha contatos, foto, formação e versão de impressão. O perfil confirma as referências aos projetos. O cargo atual vem da informação fornecida pelo titular nesta revisão. Empresa, início, atribuições, certificações, nível de inglês e LinkedIn ficaram sem comprovação.
+- **Currículo e perfil.** O site anterior já tinha contatos, foto, formação e versão de impressão. O perfil confirma as referências aos projetos. O titular confirmou o estágio de TI na Metroman desde maio de 2026 e descreveu as atividades de suporte, manutenção, automação e conferência fiscal. Certificações, nível de inglês e LinkedIn seguem sem confirmação.
 
 A [matriz de 36 evidências](evidencias.md) identifica os arquivos nas revisões analisadas. Os testes dos outros projetos foram examinados como código, sem reexecução das respectivas infraestruturas. As verificações executadas no currículo estão no [relatório de validação](validacao.md).
 
@@ -32,7 +32,8 @@ A [matriz de 36 evidências](evidencias.md) identifica os arquivos nas revisões
 | Docker, CI/CD e testes | Configurações e testes verificados; implantação automática condicional identificada no AgendaFácil |
 | IA no desenvolvimento | Codex documentado na revisão do Trilha; refatorações, testes, documentação e captura da demo |
 | Python | Em estudo, conforme currículo anterior |
-| Sustentação profissional, backlog, métodos ágeis, colaboração no emprego | Dependem da confirmação de atividades reais no estágio |
+| Sustentação e colaboração no emprego | O titular relata suporte a colaboradores de diferentes setores, resolução de falhas e apoio à manutenção dos sistemas internos da Metroman |
+| Gestão de backlog e métodos ágeis | Sem confirmação de uso no estágio |
 | Bancos e fintechs, soluções com IA | Áreas de interesse profissional |
 | GCP, microsserviços, DDD, inglês intermediário, treinamento de modelos | Sem evidência suficiente para atribuição de experiência ou nível |
 
