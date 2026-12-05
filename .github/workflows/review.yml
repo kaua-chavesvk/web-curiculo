@@ -18,15 +18,32 @@ jobs:
         with:
           node-version: '24'
           cache: npm
-      - run: python -m pip install -r requirements.txt
+      - run: python -m pip install --require-hashes -r requirements.lock
       - run: npm ci
       - run: npm audit --audit-level=high
+      - name: Verificar saídas versionadas
+        run: |
+          python scripts/build.py
+          git diff --exit-code
+          python scripts/check_sitemap.py
       - run: python scripts/activity.py
       - run: python scripts/build.py
       - run: npm run lint
       - run: npx playwright-core install --with-deps chromium
       - run: npm test
       - run: python scripts/stage.py
+      - name: Medir desempenho e acessibilidade da página inicial
+        run: |
+          cd .reports
+          mv site web-curiculo
+          python -m http.server 8174 --bind 127.0.0.1 > server.log 2>&1 &
+          trap 'kill $!' EXIT
+          cd ..
+          curl --retry 10 --retry-connrefused -fsS http://127.0.0.1:8174/web-curiculo/ -o /dev/null
+          export CHROME_PATH=$(node --input-type=module -e "import {chromium} from 'playwright-core'; console.log(chromium.executablePath())")
+          npx --no-install lighthouse http://127.0.0.1:8174/web-curiculo/ --quiet --chrome-flags="--headless --no-sandbox" --only-categories=performance,accessibility --output=json --output-path=.reports/lighthouse.json
+          node -e "const c=require('./.reports/lighthouse.json').categories; if(Math.min(c.performance.score,c.accessibility.score)<0.95) process.exit(1)"
+          mv .reports/web-curiculo .reports/site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .reports/site

@@ -59,6 +59,8 @@ def write_pdf(path, profile, projects, lang):
         + link(profile["site"], profile["site"].removeprefix("https://")),
         9,
     )
+    if profile.get("linkedin"):
+        line(link(profile["linkedin"], "LinkedIn"), 9)
     heading(t("Objetivo e resumo", "Objective and profile"))
     line(local(profile["objective"]))
     line(local(profile["summary"]))

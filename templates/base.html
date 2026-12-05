@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<!-- Gerado por scripts/build.py a partir de templates/ e data/. -->
 <html lang="{{ 'pt-BR' if lang=='pt' else 'en' }}">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,6 +14,6 @@
 <a class="skip" href="#main">{{ t('Pular para o conteúdo','Skip to content') }}</a>
 <header><div class="wrap bar"><a class="brand" href="{{ home }}#inicio"><img src="{{ root }}assets/favicon.svg" width="34" height="34" alt=""><b>Kauã Chaves</b></a>
 <nav aria-label="{{ t('Principal','Main') }}"><a href="{{ home }}#projetos">{{ t('Projetos','Projects') }}</a><a href="{{ home }}#perfil">{{ t('Perfil','Profile') }}</a><a href="{{ home }}#competencias">{{ t('Competências','Skills') }}</a><a href="{{ home }}#contato">{{ t('Contato','Contact') }}</a></nav>
-<div class="controls"><a class="lang" href="{{ alternate }}" hreflang="{{ 'en' if lang=='pt' else 'pt-BR' }}" aria-label="{{ t('EN · Read in English','PT · Ler em português') }}">{{ t('EN','PT') }}</a><button type="button" class="theme" hidden aria-label="{{ t('Tema claro','Light theme') }}" aria-pressed="false">{{ icon('sun') }}</button></div></div></header>
+<div class="controls">{% if profile.linkedin %}<a href="{{ profile.linkedin }}">LinkedIn</a>{% endif %}<a class="lang" href="{{ alternate }}" hreflang="{{ 'en' if lang=='pt' else 'pt-BR' }}" aria-label="{{ t('EN · Read in English','PT · Ler em português') }}">{{ t('EN','PT') }}</a><button type="button" class="theme" hidden aria-label="{{ t('Tema claro','Light theme') }}" aria-pressed="false">{{ icon('sun') }}</button></div></div></header>
 <main id="main" class="wrap">{% block content %}{% endblock %}</main>
-<footer><div class="wrap bar"><b>Kauã Chaves</b><span>Fortaleza · Brasil</span><a href="#main">{{ t('Voltar ao início','Back to top') }} ↑</a></div></footer></body></html>
+<footer><div class="wrap bar"><b>Kauã Chaves</b><span>Fortaleza · {{ t("Brasil","Brazil") }}</span>{% if profile.linkedin %}<a href="{{ profile.linkedin }}">LinkedIn</a>{% endif %}<a href="#main">{{ t('Voltar ao início','Back to top') }} ↑</a></div></footer></body></html>

@@ -35,6 +35,10 @@ python -m http.server 8000 --bind 127.0.0.1
 
 A página inicial fica em [localhost:8000](http://localhost:8000/). Para conferir o prefixo original, inicie o servidor no diretório pai e abra `/web-curiculo/`.
 
+## Atualizar o cargo
+
+Altere as duas traduções de `role` e `title` em `data/profile.json`. Revise o resumo, execute `python scripts/build.py` e confira os dois PDFs e as páginas iniciais. Inclua os arquivos gerados na mesma revisão. Para instalar o ambiente verificado pela CI, use `python -m pip install --require-hashes -r requirements.lock`. Ao mudar uma dependência, atualize o lock com as versões transitivas e hashes publicados no PyPI.
+
 ## Editar e reconstruir
 
 Use Python 3.13 ou 3.14 e Node.js 24 para as ferramentas de desenvolvimento.

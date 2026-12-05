@@ -32,7 +32,7 @@ try:
 except (OSError, URLError, ValueError, KeyError) as error:
     if not previous:
         raise
-    print(f"Snapshot preserved ({type(error).__name__}).", file=sys.stderr)
+    print(f"::warning::Snapshot preserved ({type(error).__name__}).", file=sys.stderr)
 else:
     temporary = snapshot.with_suffix(".tmp")
     temporary.write_text(

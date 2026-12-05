@@ -175,8 +175,8 @@ def render_language(lang):
             local(case["caseTitle"]) + " | " + case["name"]
             if case
             else t(
-                "Kauã Chaves | Desenvolvedor Full-Stack e Engenharia de Software",
-                "Kauã Chaves | Full-Stack Developer and Software Engineering",
+                "Kauã Chaves | Estágio em TI e projetos full-stack",
+                "Kauã Chaves | IT Internship and Full-Stack Projects",
             )
         )
         description = local(case["description"] if case else PROFILE["summary"])
