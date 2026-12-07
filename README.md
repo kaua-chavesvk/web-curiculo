@@ -1,5 +1,7 @@
 # Kauã Chaves · Currículo e portfólio
 
+**Português** · [English](README.en.md)
+
 Portfólio bilíngue de um estagiário de TI e estudante de Análise e Desenvolvimento de Sistemas em Fortaleza. A página apresenta experiência profissional, formação, competências com evidências e três estudos de caso de projetos pessoais.
 
 [Endereço de produção do currículo](https://kaua-chavesvk.github.io/web-curiculo/) · [Auditoria dos projetos](docs/auditoria.md) · [Matriz de evidências](docs/evidencias.md) · [Validação local](docs/validacao.md)
